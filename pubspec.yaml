@@ -1,0 +1,94 @@
+name: pocket_pal
+description: "On-device AI assistant with vision capabilities - Run AI models locally"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.3
+
+  # Navigation
+  go_router: ^13.0.0
+
+  # Local Storage
+  sqflite: ^2.3.0
+  path_provider: ^2.1.1
+  shared_preferences: ^2.2.2
+  # Drift for database (replaces Isar - Isar is incompatible with AGP 8.x)
+  drift: ^2.22.1
+  drift_flutter: ^0.2.4
+  sqlite3_flutter_libs: ^0.5.28
+
+  # Networking (for model downloads only)
+  dio: ^5.4.0
+
+  # FFI for native inference engines
+  ffi: ^2.1.0
+
+  # UI Components
+  cupertino_icons: ^1.0.8
+  flutter_animate: ^4.3.0
+  shimmer: ^3.0.0
+  percent_indicator: ^4.2.3
+  flutter_markdown: ^0.6.18
+  google_fonts: ^6.1.0
+
+  # Permissions
+  permission_handler: ^11.1.0
+
+  # Device Info & Monitoring
+  device_info_plus: ^9.1.1
+  battery_plus: ^5.0.2
+  system_info_plus: ^0.0.5
+  disk_space_plus: ^0.2.6
+
+  # File handling
+  path: ^1.8.3
+  crypto: ^3.0.3
+  archive: ^3.4.9
+
+  # Utils
+  equatable: ^2.0.5
+  freezed_annotation: ^2.4.1
+  json_annotation: ^4.8.1
+  uuid: ^4.2.2
+  intl: ^0.19.0
+  collection: ^1.18.0
+  rxdart: ^0.27.7
+
+  # Logging
+  logger: ^2.0.2+1
+
+  # URL handling
+  url_launcher: ^6.2.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+  # Code Generation
+  build_runner: ^2.4.7
+  riverpod_generator: ^2.3.9
+  freezed: ^2.4.6
+  json_serializable: ^6.7.1
+  drift_dev: ^2.22.1
+
+  # Testing
+  mocktail: ^1.0.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/animations/
+

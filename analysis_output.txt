@@ -1,0 +1,16 @@
+﻿Analyzing lib...
+
+   info - application\application.dart:7:9 - Library names are not necessary. Remove the library name. - unnecessary_library_name
+   info - core\core.dart:7:9 - Library names are not necessary. Remove the library name. - unnecessary_library_name
+   info - core\errors\exceptions.dart:1:1 - Dangling library doc comment. Add a 'library' directive after the library comment. - dangling_library_doc_comments
+   info - core\utils\extensions.dart:1:1 - Dangling library doc comment. Add a 'library' directive after the library comment. - dangling_library_doc_comments
+   info - core\utils\extensions.dart:60:15 - Unnecessary braces in a string interpolation. Try removing the braces. - unnecessary_brace_in_string_interps
+   info - core\utils\extensions.dart:60:22 - Unnecessary braces in a string interpolation. Try removing the braces. - unnecessary_brace_in_string_interps
+   info - core\utils\extensions.dart:60:31 - Unnecessary braces in a string interpolation. Try removing the braces. - unnecessary_brace_in_string_interps
+   info - domain\domain.dart:7:9 - Library names are not necessary. Remove the library name. - unnecessary_library_name
+   info - infrastructure\infrastructure.dart:7:9 - Library names are not necessary. Remove the library name. - unnecessary_library_name
+   info - platform\platform.dart:2:9 - Library names are not necessary. Remove the library name. - unnecessary_library_name
+   info - presentation\pages\model_hub\model_hub_page.dart:125:9 - Use the null-aware marker '?' rather than a null check via an 'if'. Try using '?'. - use_null_aware_elements
+   info - presentation\presentation.dart:2:9 - Library names are not necessary. Remove the library name. - unnecessary_library_name
+
+12 issues found.
